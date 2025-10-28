@@ -1,0 +1,114 @@
+/* Orderoversikt tabell - TABLE LAYOUT */
+
+/* Container styling */
+.table-container {
+    width: 90%;
+    margin: 100px auto; /* MER luft over OGSÅ */
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    padding: 25px 30px;
+}
+
+/* Overskrift */
+.table-container h1 {
+    text-align: center;
+    color: green;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 60px;  /* luft mellom tittel og tabell */
+}
+
+/* Table layout */
+.table {
+    width: 100%;
+    display: table;
+    border-collapse: collapse;
+    background: #fff;
+}
+
+/* Header row */
+.table .header {
+    display: table-row;
+    background: #e6e6e6;
+    font-weight: bold;
+    height: 70px;
+    font-size: 18px;
+}
+
+.table .header > div {
+    display: table-cell;
+    vertical-align: middle;
+    padding: 18px 22px !important;
+}
+
+/* Rounded header corners */
+.table .header > div:first-child {
+    border-top-left-radius: 12px;
+}
+.table .header > div:last-child {
+    border-top-right-radius: 12px;
+}
+
+/* Data rows */
+.table .row {
+    display: table-row;
+    height: 55px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+/* Remove last border */
+.table .row:last-child {
+    border-bottom: none;
+}
+
+/* Table cells */
+.table .col-1,
+.table .col-2,
+.table .col-3,
+.table .col-4 {
+    display: table-cell;
+    vertical-align: middle;
+    padding: 10px 22px;
+    font-size: 16px;
+}
+
+/* Status badges */
+.badge {
+    padding: 6px 20px;
+    border-radius: 18px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #fff;
+    display: inline-block;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.bg-success {
+    background-color: #0b8a00;
+}
+
+.bg-warning {
+    background-color: orange;
+}
+
+/* Details button */
+.btn {
+    padding: 6px 16px;
+    border: none;
+    border-radius: 18px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.btn-success {
+    background-color: #28a745;
+    color: white;
+}
+
+.btn-success:hover {
+    background-color: #1e7c34;
+}
